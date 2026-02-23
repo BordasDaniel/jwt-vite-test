@@ -58,11 +58,13 @@ export const App = () => {
         </div>
       ) : (
          <div><h1>Bejelentkezés</h1>
-        Felhasználó: <input type="text"
+        <label htmlFor="username">Username:</label> <input type="text"
+        id="username"
         placeholder='felhasználónév'
         value={username}
         onChange={(event) => setUsername(event.target.value) } /> <br />
-        Jelszó: <input type="password"
+        <label htmlFor="password">Password:</label> <input type="password"
+        id="password"
         placeholder='jelszó'
         value={password}
       onChange={(event) => setPassword(event.target.value) } /> <br />
